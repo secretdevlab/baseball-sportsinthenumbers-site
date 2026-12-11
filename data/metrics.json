@@ -1,0 +1,37 @@
+[
+  {
+    "abbr": "wOBA",
+    "name": "Weighted on-base average",
+    "summary": "Credits each offensive event by how many runs it is worth, then scales the result so it reads like an on-base percentage. A higher wOBA means more offense per plate appearance."
+  },
+  {
+    "abbr": "wRC+",
+    "name": "Weighted runs created plus",
+    "summary": "Park- and league-adjusted hitting. 100 is average. 110 is 10 percent above average, and 90 is 10 percent below."
+  },
+  {
+    "abbr": "OPS+",
+    "name": "On-base plus slugging plus",
+    "summary": "On-base percentage plus slugging, adjusted for park and league. It uses the same 100-is-average scale as wRC+."
+  },
+  {
+    "abbr": "xwOBA",
+    "name": "Expected weighted on-base average",
+    "summary": "Statcast's estimate of wOBA. Balls in play are credited from exit velocity and launch angle instead of the play's result. Strikeouts and walks still count as they happened."
+  },
+  {
+    "abbr": "FIP",
+    "name": "Fielding independent pitching",
+    "summary": "Estimates a pitcher's ERA from strikeouts, walks, hit batters, and home runs, leaving out most of the defense and the balls in play."
+  },
+  {
+    "abbr": "xERA",
+    "name": "Expected ERA",
+    "summary": "Statcast's estimate of ERA from the quality of contact a pitcher allows, rather than from the runs that actually scored."
+  },
+  {
+    "abbr": "WAR",
+    "name": "Wins above replacement",
+    "summary": "How many wins a player is worth compared with a replacement-level player. FanGraphs and Baseball-Reference publish different versions, so a video page names which one the locked figure came from."
+  }
+]

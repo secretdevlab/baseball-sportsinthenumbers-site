@@ -1,0 +1,42 @@
+{
+  "name": "Baseball In The Numbers",
+  "note": "Red and charcoal sampled from data/brand/logo.png. The page uses that red, a night-stadium charcoal, white outlines, and self-hosted Barlow Condensed italic for display type.",
+  "colors": {
+    "red": {
+      "hex": "#F81020",
+      "use": "Primary accent sampled from the logo slashes and the word NUMBERS. Rules, the wordmark, and large italic accents."
+    },
+    "redDeep": {
+      "hex": "#C40E18",
+      "use": "Tab and button fill so white italic labels stay readable on the brand red."
+    },
+    "charcoal": {
+      "hex": "#10141A",
+      "use": "Page background, sampled from the night sky at the logo corners."
+    },
+    "night": {
+      "hex": "#070B10",
+      "use": "Header and the deepest stadium black."
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "use": "Primary text."
+    },
+    "muted": {
+      "hex": "#C9CED6",
+      "use": "Secondary text."
+    },
+    "line": {
+      "hex": "#F2F4F7",
+      "use": "Outlined panel borders."
+    }
+  },
+  "fonts": {
+    "display": "Barlow Condensed, heavy italic, self-hosted, SIL Open Font License",
+    "body": "Barlow, self-hosted, SIL Open Font License"
+  },
+  "assets": {
+    "logo.png": "Channel logo, 1774x887. Source for the header mark, favicon, apple-touch icon, about image, and default Open Graph image.",
+    "banner.jpg": "YouTube channel banner, 2560x1440. Home hero."
+  }
+}
