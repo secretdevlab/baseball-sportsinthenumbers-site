@@ -1,0 +1,13 @@
+{
+  "siteUrl": "https://baseball.sportsinthenumbers.com",
+  "updated": "2026-12-10",
+  "gaMeasurementId": "",
+  "channelName": "Baseball In The Numbers",
+  "channelUrl": "",
+  "subscribeUrl": "",
+  "hubUrl": "https://sportsinthenumbers.com/",
+  "hubLabel": "Sports In The Numbers",
+  "tagline": "MLB ADVANCED STATS · wOBA · wRC+ · OPS+ · xwOBA · FIP · xERA · WAR",
+  "_channelUrl": "PLACEHOLDER. Leave channelUrl and subscribeUrl empty until the real YouTube channel URL is known. Do not invent one. When it is known, set channelUrl to that URL and subscribeUrl to the same URL plus ?sub_confirmation=1.",
+  "_gaMeasurementId": "PLACEHOLDER. Leave gaMeasurementId empty until a real GA4 measurement ID exists. The build omits the analytics snippet while this is empty."
+}
